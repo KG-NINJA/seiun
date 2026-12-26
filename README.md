@@ -12,7 +12,9 @@ Combine multiple **Sora-generated video scenes** into a seamless short film usin
 
 ### 💡 Requirements
 - Python 3.10+
-- moviepy (`pip install moviepy`)
+- MoviePy 2.x (`python -m pip install -r requirements.txt`)
+
+Run `python -m unittest` for a small, offline encoding and playback check.
 
 ### 🌈 Optional Extensions
 - Add audio track (`AudioFileClip`)
